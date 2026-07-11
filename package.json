@@ -1,0 +1,61 @@
+{
+  "name": "cues",
+  "version": "0.1.0",
+  "description": "Tiny synthesized interaction sounds that make interfaces feel alive. Zero dependencies, zero audio files — hover, click and toggle blips generated with the Web Audio API, wired up automatically through data-cue attributes.",
+  "type": "module",
+  "main": "./dist/cues.cjs",
+  "module": "./dist/cues.js",
+  "types": "./dist/cues.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/cues.d.ts",
+      "import": "./dist/cues.js",
+      "require": "./dist/cues.cjs"
+    }
+  },
+  "unpkg": "./dist/cues.iife.js",
+  "jsdelivr": "./dist/cues.iife.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm run test && npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mr-cheffy/cues.git"
+  },
+  "keywords": [
+    "sound",
+    "audio",
+    "ui",
+    "sfx",
+    "web-audio",
+    "interaction",
+    "microinteraction",
+    "sound-effects",
+    "blip",
+    "haptics"
+  ],
+  "author": "",
+  "license": "MPL-2.0",
+  "bugs": {
+    "url": "https://github.com/mr-cheffy/cues/issues"
+  },
+  "homepage": "https://github.com/mr-cheffy/cues#readme",
+  "sideEffects": [
+    "./dist/cues.iife.js"
+  ],
+  "devDependencies": {
+    "jsdom": "^26.0.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.0.0"
+  }
+}
