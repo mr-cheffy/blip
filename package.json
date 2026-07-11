@@ -1,7 +1,7 @@
 {
-  "name": "cues",
-  "version": "0.1.0",
-  "description": "Tiny synthesized interaction sounds that make interfaces feel alive. Zero dependencies, zero audio files — hover, click and toggle blips generated with the Web Audio API, wired up automatically through data-cue attributes.",
+  "name": "@cheffy/cues",
+  "version": "1.0.0",
+  "description": "Tiny library for playing short sound effects in the browser.",
   "type": "module",
   "main": "./dist/cues.cjs",
   "module": "./dist/cues.js",
